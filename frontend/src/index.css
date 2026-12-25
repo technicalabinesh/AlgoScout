@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-serif-italic {
+    font-family: 'Playfair Display', 'Instrument Serif', Georgia, serif;
+    font-style: italic;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #0a1120;
+    min-height: 100vh;
+  }
+}
+
+/* Subtle editorial scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.editorial-card {
+  background: #ffffff;
+  border: 1px solid #e7eaf0;
+  box-shadow: 0 2px 12px -4px rgba(10, 17, 32, 0.05);
+}
+
+.editorial-card-soft {
+  background: #f6f7f9;
+  border: 1px solid #eceef2;
+}
+
+.editorial-pill {
+  background: #f3f4f6;
+  color: #475569;
+  letter-spacing: 0.08em;
+}
